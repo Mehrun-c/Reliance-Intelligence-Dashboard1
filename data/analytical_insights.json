@@ -1,0 +1,69 @@
+{
+    "generated_at": "2026-12-06T22:55:52.811815",
+    "company_name": "Reliance Industries Limited",
+    "founder": "Dhirubhai Ambani",
+    "chairman": "Mukesh D. Ambani",
+    "key_metrics": {
+        "total_board_members": 14,
+        "total_business_segments": 6,
+        "total_related_companies": 292,
+        "total_subsidiaries": 272,
+        "total_associates_joint_ventures": 20,
+        "total_sources": 7,
+        "total_records": 320
+    },
+    "leadership_distribution": {
+        "Independent Director": {
+            "count": 7,
+            "percentage": 50.0
+        },
+        "Executive Director": {
+            "count": 4,
+            "percentage": 28.57
+        },
+        "Non-Executive Director": {
+            "count": 2,
+            "percentage": 14.29
+        },
+        "Chairman & Managing Director, RIL": {
+            "count": 1,
+            "percentage": 7.14
+        }
+    },
+    "relationship_distribution": {
+        "Subsidiary": {
+            "count": 272,
+            "percentage": 93.15
+        },
+        "Associate/Joint Venture": {
+            "count": 20,
+            "percentage": 6.85
+        }
+    },
+    "business_segments": [
+        "Energy",
+        "Petrochemicals",
+        "Retail",
+        "Digital Services-Jio",
+        "New Energy & New Materials",
+        "Media & Entertainment"
+    ],
+    "data_quality": {
+        "total_cells": 1294,
+        "available_cells": 973,
+        "missing_cells": 321,
+        "completeness_percentage": 75.19,
+        "duplicate_rows": 0
+    },
+    "analytical_insights": [
+        "Reliance Industries Limited has 14 listed board members.",
+        "Independent directors account for 50.0% of the listed board.",
+        "The official business overview lists 6 business segments.",
+        "The company relationship dataset contains 292 company records.",
+        "Subsidiaries account for 93.15% of the listed company relationships.",
+        "Associates and joint ventures account for 6.85% of the listed company relationships.",
+        "The research dataset contains 320 structured records and 7 primary source records.",
+        "Overall field completeness is 75.19%, including optional fields.",
+        "The cleaned datasets contain 0 exact duplicate rows."
+    ]
+}
