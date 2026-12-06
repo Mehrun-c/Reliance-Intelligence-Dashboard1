@@ -1,0 +1,76 @@
+============================================================
+RELIANCE INTELLIGENCE - DATA CLEANING
+============================================================
+
+============================================================
+CLEANING: company_profile.csv
+============================================================
+Original records: 1
+Duplicates removed: 0
+Required fields: PASSED
+Unique identifiers: PASSED
+URL format validation: PASSED
+Optional missing values: 1
+Cleaned records: 1
+
+============================================================
+CLEANING: leadership.csv
+============================================================
+Original records: 14
+Duplicates removed: 0
+Required fields: PASSED
+Unique identifiers: PASSED
+URL format validation: PASSED
+Optional missing values: 28
+Cleaned records: 14
+
+============================================================
+CLEANING: business_segments.csv
+============================================================
+Original records: 6
+Duplicates removed: 0
+Required fields: PASSED
+Unique identifiers: PASSED
+URL format validation: PASSED
+Optional missing values: 0
+Cleaned records: 6
+
+============================================================
+CLEANING: subsidiaries.csv
+============================================================
+Original records: 292
+Duplicates removed: 0
+Required fields: PASSED
+Unique identifiers: PASSED
+URL format validation: PASSED
+Relationship validation: PASSED
+Optional missing values: 292
+Cleaned records: 292
+
+============================================================
+CLEANING: sources.csv
+============================================================
+Original records: 7
+Duplicates removed: 0
+Required fields: PASSED
+Unique identifiers: PASSED
+URL format validation: PASSED
+Date validation: PASSED
+Optional missing values: 0
+Cleaned records: 7
+Saved: C:\Users\HP\Desktop\Reliance_Intelligence_Dashboard\data\cleaned\company_profile.csv
+Saved: C:\Users\HP\Desktop\Reliance_Intelligence_Dashboard\data\cleaned\leadership.csv
+Saved: C:\Users\HP\Desktop\Reliance_Intelligence_Dashboard\data\cleaned\business_segments.csv
+Saved: C:\Users\HP\Desktop\Reliance_Intelligence_Dashboard\data\cleaned\subsidiaries.csv
+Saved: C:\Users\HP\Desktop\Reliance_Intelligence_Dashboard\data\cleaned\sources.csv
+
+============================================================
+DATA CLEANING SUMMARY
+============================================================
+Datasets cleaned: 5
+Records before cleaning: 320
+Records after cleaning: 320
+Total records removed: 0
+Validation status: PASSED
+Original datasets preserved.
+Data cleaning completed successfully!

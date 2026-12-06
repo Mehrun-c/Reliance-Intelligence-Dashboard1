@@ -1,0 +1,38 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Backup folders
+data_backup_*/
+
+# Temporary database files
+*.db-journal
+*.db-wal
+*.db-shm
+data/reliance_temp.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary research files
+data/*.html
+data/*_inspection.txt
+data/scraping_preview.txt
+data/subsidiary_structure.txt
